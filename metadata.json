@@ -1,0 +1,6 @@
+{
+  "name": "Cafe Baha",
+  "description": "A cozy, comforting, and real neighbourhood cafe website for Cafe Baha in Akshayanagar, Bengaluru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
